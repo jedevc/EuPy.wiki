@@ -2,6 +2,8 @@ What is the Room class? It's the base class that all classes wishing to do thing
 
 Here are the fields that are in the Room class and which ones you can use and which ones should just be left alone. If the room is marked as Override-able then you can override it directly. You can even override the methods without that mark but I don't recommend it.
 
+***
+
     __init__(roomname, password)
 This is the method that is called only once: as soon as the room is directly created. Most likely, you will need to override this function. You're perfectly free to do this but make sure to call super(). Or you will get errors.
 ***
