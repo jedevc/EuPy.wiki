@@ -1,4 +1,3 @@
-#Room Class
 What is the Room class? It's the base class that all classes wishing to do things with euphoria will have to inherit from so it's quite important to know what the different bits do. This is important reading to anyone who wishes to more complex things than the basic examples show.
 
 Here are the fields that are in the Room class and which ones you can use and which ones should just be left alone. If the room is marked as Override-able then you can override it directly. You can even override the methods without that mark but I don't recommend it.
