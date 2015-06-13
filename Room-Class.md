@@ -4,50 +4,30 @@ Here are the fields that are in the Room class and which ones you can use and wh
 
 ***
 
-    __init__(roomname, password)
+# \_\_init\_\_(roomname, password)
 **Override-able**
 
-This is the method that is called only once: as soon as the room is directly created. Most likely, you will need to override this function. You're perfectly free to do this but make sure to call super(). Or you will get errors.
+This is the method that is called only once: as soon as the room is directly created. Most likely, you will need to override this function. You're perfectly free to do this but make sure to call super(). This is the only place you should be calling super() while using this library.
 ***
-
-    join()
+# join()
 This method connects to the room itself and sends an authorization packet if the room is private. 
 ***
-
-    identify()
+# identify()
 Identifies the bot according to self.nickname. 
 ***
+# quit()
 
-    close()
-Closes the connection with the room and gives the instructions for run() to terminate. Called from quit().
+This function closes the connection and terminates the bot's long running run() method.
 ***
-
-    ready()
+# ready()
 **Override-able**
 
-This method is called every time that the connection is ready to transmit and receive information. It is overridden by classes that directly inherit from Room. Do not use this if you are not directly inheriting from it. 
+This method is called every time that the connection is ready to transmit and receive information. 
 ***
-
-    setup()
+# cleanup()
 **Override-able**
 
-If you want to be able to override something like ready() and your class does not directly extend Room then this method provides the exact same functionality.
+This is the place to close resources when the bot is terminated.
 ***
-
-    quit()
-**Override-able**
-
-This function is like ready() in a way. It is only overridden by classes that directly extend Room. It should be used as a way to free all the resources that have been used.
-
-Note:
--You must either call super() or close() here if you override this.
-***
-
-    cleanup()
-**Override-able**
-
-For classes that do not extend Room directly, this is the way to close resources when the bot is stopped.
-***
-
-    run()
+# run()
 Run the bot. It does not stop until multiple connection errors are reached or quit() has been called.
