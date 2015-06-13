@@ -19,7 +19,7 @@ Identifies the bot according to self.nickname.
 ***
 
     close()
-Closes the connection with the room and gives the instructions for run() to terminate. 
+Closes the connection with the room and gives the instructions for run() to terminate. Called from quit().
 ***
 
     ready()
