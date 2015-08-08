@@ -11,6 +11,14 @@ What's the point of connecting if you can't do anything? The ChatRoom handles me
     send_chat(content, parent="") -> None
 
 ***
+# StandardRoom
+StandardRoom is intended as a replacement for ChatRoom. It does everything that ChatRoom does but also implements the bot standards as shown [here](https://github.com/jedevc/botrulez). Change the variables below to alter the behaviour of the bot.
+
+### Variables
+    ping_text -> String
+    short_help_text -> String
+    help_text -> String
+***
 # NickRoom
 In the event that you need to change the name of a bot while it is running, then this class has methods for that.
 
