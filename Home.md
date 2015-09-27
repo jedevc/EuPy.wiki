@@ -5,4 +5,4 @@ If you're just getting started, check out the [Basics](https://github.com/jedevc
 This project is constantly being changed and updated (and if it's not it's stable or I've forgotten it exists). So, if you think this lib could do with a new feature, then feel free to clone it and put in a pull request. Or, just mention it to me on euphoria or add an issue. 
 
 # Useful links
-[Euphoria Packet Format](https://github.com/euphoria-io/heim/wiki/Euphoria-Packet-Format)
+[Euphoria API](https://github.com/euphoria-io/heim/blob/master/doc/api.md)
